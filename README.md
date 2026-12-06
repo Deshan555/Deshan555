@@ -1,4 +1,61 @@
- <p align="center">
+<p align="center">
+  <a href="https://andromon.netlify.app"><img src="https://raw.githubusercontent.com/Deshan555/Deshan555/main/andromon/banner.png" alt="Andromon: your Android phone, on your computer" width="100%"></a>
+</p>
+
+<h3 align="center">I build Andromon: a free phone manager for Android, on Windows, macOS and Linux.</h3>
+
+<p align="center">
+  <a href="https://github.com/Deshan555/Andromon_Releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Deshan555/Andromon_Releases?label=latest&labelColor=292A2C&color=9CD237"></a>
+  <a href="https://github.com/Deshan555/Andromon_Releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Deshan555/Andromon_Releases/total?label=downloads&labelColor=292A2C&color=9CD237"></a>
+  <img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-E3F786?labelColor=292A2C">
+  <img alt="No account, no ads" src="https://img.shields.io/badge/no%20account%20·%20no%20ads-E3F786?labelColor=292A2C">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Deshan555/Andromon_Releases/releases/latest"><b>⬇ Download</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://andromon.netlify.app">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://andromon.netlify.app/guide/">User guide</a>
+  &nbsp;·&nbsp;
+  <a href="https://andromon.netlify.app/ai/">AI apps (MCP)</a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Deshan555/Deshan555/main/andromon/messages.png" alt="Messages on the computer" width="32%">
+  <img src="https://raw.githubusercontent.com/Deshan555/Deshan555/main/andromon/mirror.png" alt="The phone's screen, mirrored" width="32%">
+  <img src="https://raw.githubusercontent.com/Deshan555/Deshan555/main/andromon/debloat.png" alt="Debloat: every pre-installed app rated" width="32%">
+</p>
+
+## What it does
+
+Plug in your phone, or connect over Wi‑Fi, and everything on it opens in one window. No root, no account, and nothing to set up on the phone.
+
+|   |   |
+|---|---|
+| 🖥 **See and control** the phone's screen from your computer | 💬 **Text** from your keyboard, and see calls as they come in |
+| 🖼 **Browse photos** and videos on a big screen | 📁 **Move files** both ways with a real file manager |
+| 💾 **Back up** contacts, messages, apps and photos in one click | 🧹 **Debloat** pre-installed apps, each rated, all reversible |
+| 🔋 **Check** battery health and storage | 🧰 **For developers:** logcat, shell and test automation |
+
+## Let AI apps use your phone
+
+Andromon has an **MCP server**, so AI apps such as Claude Code, Cursor and LM Studio can work with your phone. It is off until you turn it on. You choose what they may see, and whether they must ask you before they change anything. [More about AI apps →](https://andromon.netlify.app/ai/)
+
+## Repositories
+
+| | |
+|---|---|
+| [**Andromon_PC**](https://github.com/Deshan555/Andromon_PC) | The desktop app for Windows, macOS and Linux |
+| [**Andromon-android**](https://github.com/Deshan555/Andromon-android) | The Companion app: SMS, contacts, call log, calendar and Wi‑Fi file transfer |
+| [**Andromon_Releases**](https://github.com/Deshan555/Andromon_Releases) | Downloads, with checksums |
+| [**Andromon_Web**](https://github.com/Deshan555/Andromon_Web) | The website and user guide |
+
+<p align="center"><sub>Free and open source (GPL-3.0). Bug reports and ideas are welcome in <a href="https://github.com/Deshan555/Andromon_Releases/discussions">Discussions</a>.</sub></p>
+
+---
+
+<p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/Deshan555/Deshan555/main/83183485-73c4-4b51-b9b4-16abe168dbb6.png" alt="Buttowski Developer Banner"/>
 </p>
 
