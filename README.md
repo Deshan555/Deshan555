@@ -26,7 +26,7 @@
 <!-- repos:start -->
 <p>
   <a href="https://github.com/Deshan555/IOT-Smart_Farming"><img src="img/repo-1.svg" width="49%" alt="IOT-Smart_Farming, 118 stars"></a>
-  <a href="https://github.com/Deshan555/Andromon_Releases"><img src="img/repo-2.svg" width="49%" alt="Andromon_Releases, 27 stars"></a>
+  <a href="https://github.com/Deshan555/Andromon_Releases"><img src="img/repo-2.svg" width="49%" alt="Andromon_Releases, 30 stars"></a>
   <a href="https://github.com/Deshan555/Social-Media-Platform"><img src="img/repo-3.svg" width="49%" alt="Social-Media-Platform, 26 stars"></a>
   <a href="https://github.com/Deshan555/Library-Management-System-Java"><img src="img/repo-4.svg" width="49%" alt="Library-Management-System-Java, 25 stars"></a>
 </p>
